@@ -2,7 +2,7 @@
 
 This firmware controls an SG90 dispensing gate on a classic Arduino Uno (ATmega328P). An HC-SR04 detects when a pet approaches. An HX711 load cell amplifier measures the food remaining in the hopper or bowl and checks the weight change after each dispense.
 
-**Hardware prototype:** [Confirm before publishing: I assembled the Arduino Uno feeder prototype.] Assembly is separate from hardware acceptance testing. The [test instructions and hardware limits](#tests-and-hardware-limits) distinguish AVR simulation from checks on the physical feeder.
+**Hardware prototype: I assembled the Arduino Uno feeder prototype.] Assembly is separate from hardware acceptance testing. The [test instructions and hardware limits](#tests-and-hardware-limits) distinguish AVR simulation from checks on the physical feeder.
 
 The default feeding windows are 07:00-08:00, 12:00-13:00, and 17:00-18:00. During each window, a reading of 10 cm or less sustained for 4 seconds opens the gate from 0 to 90 degrees. The gate closes after 2 seconds. Each window allows one automatic dispense; the end time is exclusive.
 
